@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografik Anime: Faktor & Gandaan (Matematik Tingkatan 1)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #090d16;
+            color: #f8fafc;
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(249, 115, 22, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 85% 35%, rgba(56, 189, 248, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 50% 85%, rgba(250, 204, 21, 0.12) 0%, transparent 50%);
+        }
+
+        .font-anime-title {
+            font-family: 'Bangers', cursive;
+            letter-spacing: 0.06em;
+        }
+
+        .font-cyber {
+            font-family: 'Chakra Petch', sans-serif;
+        }
+
+        /* Anime Halftone & Speedline Accents */
+        .halftone-bg {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+            background-size: 14px 14px;
+        }
+
+        /* Anime Manga Panel Card */
+        .manga-panel {
+            background: linear-gradient(145deg, #111827 0%, #0f172a 100%);
+            border: 3px solid #f97316;
+            box-shadow: 6px 6px 0px #ea580c, 0 0 25px rgba(249, 115, 22, 0.15);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .manga-panel:hover {
+            transform: translateY(-4px);
+            box-shadow: 8px 8px 0px #facc15, 0 0 32px rgba(250, 204, 21, 0.25);
+        }
+
+        .manga-panel-blue {
+            background: linear-gradient(145deg, #0f172a 0%, #0c192c 100%);
+            border: 3px solid #38bdf8;
+            box-shadow: 6px 6px 0px #0284c7, 0 0 25px rgba(56, 189, 248, 0.15);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .manga-panel-blue:hover {
+            transform: translateY(-4px);
+            box-shadow: 8px 8px 0px #7dd3fc, 0 0 32px rgba(56, 189, 248, 0.3);
+        }
+
+        .manga-panel-gold {
+            background: linear-gradient(145deg, #1c1917 0%, #0f172a 100%);
+            border: 3px solid #facc15;
+            box-shadow: 6px 6px 0px #ca8a04, 0 0 25px rgba(250, 204, 21, 0.2);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .manga-panel-gold:hover {
+            transform: translateY(-4px);
+            box-shadow: 8px 8px 0px #fef08a, 0 0 35px rgba(250, 204, 21, 0.35);
+        }
+
+        /* Ki Aura Pulse */
+        @keyframes kiPulse {
+            0%, 100% { filter: drop-shadow(0 0 10px rgba(250, 204, 21, 0.65)); transform: translateY(0px); }
+            50% { filter: drop-shadow(0 0 24px rgba(56, 189, 248, 0.9)); transform: translateY(-6px); }
+        }
+        .ki-aura {
+            animation: kiPulse 3s ease-in-out infinite;
+        }
+
+        /* Diagonal Anime Ribbon */
+        .ribbon-skew {
+            transform: skewX(-12deg);
+        }
+        .ribbon-unskew {
+            transform: skewX(12deg);
+        }
+
+        /* Interactive Scouter Calculator Box */
+        .scouter-screen {
+            background: rgba(6, 78, 59, 0.35);
+            border: 2px solid #10b981;
+            box-shadow: inset 0 0 18px rgba(16, 185, 129, 0.3);
+        }
+    </style>
+</head>
+<body class="min-h-screen halftone-bg py-6 px-4 sm:px-6 lg:px-8">
+
+    <div class="max-w-5xl mx-auto space-y-8">
+
+        <!-- HERO BANNER: ANIME STYLE HEADER -->
+        <header class="relative overflow-hidden rounded-3xl border-4 border-amber-400 bg-gradient-to-r from-slate-900 via-orange-950/90 to-slate-900 p-6 sm:p-10 shadow-2xl">
+            <!-- Decorative Speed Lines SVG -->
+            <svg class="absolute inset-0 w-full h-full opacity-20 pointer-events-none" viewBox="0 0 800 300" preserveAspectRatio="none">
+                <line x1="0" y1="20" x2="800" y2="80" stroke="#facc15" stroke-width="2"/>
+                <line x1="0" y1="260" x2="800" y2="190" stroke="#f97316" stroke-width="3"/>
+                <line x1="150" y1="0" x2="50" y2="300" stroke="#38bdf8" stroke-width="2"/>
+                <line x1="650" y1="0" x2="750" y2="300" stroke="#facc15" stroke-width="2"/>
+            </svg>
+
+            <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-center md:text-left space-y-3 flex-1">
+                    <div class="inline-flex items-center gap-2 bg-orange-600 border-2 border-amber-300 px-4 py-1 rounded-full ribbon-skew shadow-md">
+                        <span class="ribbon-unskew font-cyber text-xs sm:text-sm font-bold tracking-wider uppercase text-white">
+                            Matematik Tingkatan 1 • DSKP KSSM (Bab 2)
+                        </span>
+                    </div>
+
+                    <h1 class="font-anime-title text-4xl sm:text-6xl text-transparent bg-clip-text bg-gradient-to-b from-yellow-200 via-amber-400 to-orange-500 drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)] leading-none">
+                        FAKTOR DAN GANDAAN
+                    </h1>
+
+                    <p class="text-slate-200 text-sm sm:text-base max-w-xl leading-relaxed">
+                        Kuasai kuasa <span class="text-amber-400 font-bold">Faktor Perdana</span>, <span class="text-sky-400 font-bold">Faktor Sepunya Terbesar (FSTB)</span>, dan <span class="text-orange-400 font-bold">Gandaan Sepunya Terkecil (GSTK)</span> bersama Goku untuk mencapai tahap kuasa Matematik maksimum!
+                    </p>
+
+                    <!-- DSKP Learning Standards Pills -->
+                    <div class="flex flex-wrap justify-center md:justify-start gap-2 pt-2">
+                        <span class="bg-slate-800/90 border border-amber-400/50 text-amber-300 text-xs font-semibold px-3 py-1 rounded-lg">2.1 Faktor, Faktor Perdana & FSTB</span>
+                        <span class="bg-slate-800/90 border border-sky-400/50 text-sky-300 text-xs font-semibold px-3 py-1 rounded-lg">2.2 Gandaan, Gandaan Sepunya & GSTK</span>
+                    </div>
+                </div>
+
+                <!-- Anime Style Super Saiyan Goku SVG Illustration -->
+                <div class="w-44 h-44 sm:w-52 sm:h-52 flex-shrink-0 ki-aura relative flex items-center justify-center">
+                    <svg viewBox="0 0 240 240" class="w-full h-full">
+                        <!-- Super Saiyan Aura Flames -->
+                        <path d="M120,10 L145,60 L185,35 L170,90 L215,105 L180,145 L205,195 L155,185 L120,225 L85,185 L35,195 L60,145 L25,105 L70,90 L55,35 L95,60 Z" fill="url(#auraGrad)" opacity="0.75"/>
+                        <defs>
+                            <linearGradient id="auraGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#fef08a"/>
+                                <stop offset="50%" stop-color="#facc15"/>
+                                <stop offset="100%" stop-color="#f97316"/>
+                            </linearGradient>
+                            <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#fef9c3"/>
+                                <stop offset="50%" stop-color="#fde047"/>
+                                <stop offset="100%" stop-color="#eab308"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Gi / Uniform -->
+                        <path d="M75,215 L85,155 L155,155 L165,215 Z" fill="#ea580c" stroke="#0f172a" stroke-width="4"/>
+                        <path d="M98,155 L120,185 L142,155 Z" fill="#1d4ed8" stroke="#0f172a" stroke-width="3"/>
+                        <!-- Neck & Jaw -->
+                        <path d="M106,135 L106,158 L134,158 L134,135 Z" fill="#fed7aa" stroke="#0f172a" stroke-width="3"/>
+                        <path d="M92,102 L95,126 L120,142 L145,126 L148,102 Z" fill="#fed7aa" stroke="#0f172a" stroke-width="3.5" stroke-linejoin="round"/>
+                        <!-- Fierce Anime Eyes & Golden Eyebrows -->
+                        <polygon points="97,108 113,113 111,118 98,115" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+                        <circle cx="106" cy="113" r="2.5" fill="#0d9488"/>
+                        <polygon points="143,108 127,113 129,118 142,115" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+                        <circle cx="134" cy="113" r="2.5" fill="#0d9488"/>
+                        <path d="M95,103 L115,110 L114,106 L96,99 Z" fill="#eab308" stroke="#0f172a" stroke-width="1.5"/>
+                        <path d="M145,103 L125,110 L126,106 L144,99 Z" fill="#eab308" stroke="#0f172a" stroke-width="1.5"/>
+                        <!-- Smirk -->
+                        <path d="M111,128 Q122,131 130,126" fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+                        <!-- Super Saiyan Golden Spiky Hair -->
+                        <path d="M88,105 L62,82 L85,78 L58,45 L94,62 L92,22 L114,52 L126,15 L136,54 L166,28 L152,66 L184,56 L156,86 L176,96 L148,104 L136,88 L124,104 L116,88 L102,104 Z" fill="url(#hairGrad)" stroke="#0f172a" stroke-width="3.5" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+        </header>
+
+        <!-- BAHAGIAN 1: 2.1 FAKTOR, FAKTOR PERDANA & FSTB -->
+        <section class="space-y-4">
+            <div class="flex items-center gap-3">
+                <div class="bg-orange-500 text-slate-950 font-anime-title text-2xl sm:text-3xl px-4 py-1 rounded-xl border-2 border-amber-300 shadow">
+                    TAHAP 1: STANDARD KANDUNGAN 2.1
+                </div>
+                <h2 class="font-cyber text-xl sm:text-2xl font-bold text-amber-400">
+                    FAKTOR, FAKTOR PERDANA & FSTB
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Kad 1: Apa itu Faktor? -->
+                <div class="manga-panel rounded-2xl p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-orange-500/20 text-orange-400 border border-orange-500 text-xs font-bold px-2.5 py-0.5 rounded-full">2.1.1 FAKTOR</span>
+                            <span class="text-xl">🟠</span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-white mb-2">Apakah itu Faktor?</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                            Faktor bagi suatu nombor bulat ialah nombor bulat yang boleh membahagi nombor itu dengan <span class="text-amber-400 font-bold">tepat (tiada baki)</span>.
+                        </p>
+                    </div>
+                    <div class="bg-slate-950/80 border border-slate-700 rounded-xl p-3.5 text-sm space-y-2">
+                        <div class="font-bold text-amber-400">Contoh: Cari semua faktor bagi 12</div>
+                        <div class="grid grid-cols-2 gap-1 text-slate-200 font-cyber text-xs">
+                            <div>12 ÷ <span class="text-orange-400 font-bold">1</span> = 12</div>
+                            <div>12 ÷ <span class="text-orange-400 font-bold">4</span> = 3</div>
+                            <div>12 ÷ <span class="text-orange-400 font-bold">2</span> = 6</div>
+                            <div>12 ÷ <span class="text-orange-400 font-bold">6</span> = 2</div>
+                            <div>12 ÷ <span class="text-orange-400 font-bold">3</span> = 4</div>
+                            <div>12 ÷ <span class="text-orange-400 font-bold">12</span> = 1</div>
+                        </div>
+                        <div class="pt-1 border-t border-slate-800 text-xs text-emerald-400 font-bold">
+                            Faktor bagi 12 = 1, 2, 3, 4, 6, 12
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kad 2: Faktor Perdana & Pemfaktoran Perdana -->
+                <div class="manga-panel rounded-2xl p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-amber-500/20 text-amber-300 border border-amber-400 text-xs font-bold px-2.5 py-0.5 rounded-full">2.1.2 FAKTOR PERDANA</span>
+                            <span class="text-xl">⚡</span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-white mb-2">Faktor Perdana</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                            Faktor bagi suatu nombor yang juga merupakan <span class="text-amber-300 font-bold">nombor perdana</span> (2, 3, 5, 7, 11, 13...).
+                        </p>
+                    </div>
+                    <div class="bg-slate-950/80 border border-slate-700 rounded-xl p-3.5 text-sm space-y-2">
+                        <div class="font-bold text-amber-400">Pemfaktoran Perdana bagi 60:</div>
+                        <div class="flex items-center justify-around font-cyber text-xs text-slate-200 bg-slate-900 p-2 rounded-lg">
+                            <div class="space-y-0.5 border-r border-slate-700 pr-3">
+                                <div><span class="text-amber-400 font-bold">2</span> | <u>60</u></div>
+                                <div><span class="text-amber-400 font-bold">2</span> | <u>30</u></div>
+                                <div><span class="text-amber-400 font-bold">3</span> | <u>15</u></div>
+                                <div><span class="text-amber-400 font-bold">5</span> | <u>&nbsp;5</u></div>
+                                <div class="pl-4 text-slate-400">1</div>
+                            </div>
+                            <div class="text-left pl-2">
+                                <div class="text-slate-400">Pembahagian Berulang:</div>
+                                <div class="text-orange-400 font-bold text-sm mt-1">60 = 2 × 2 × 3 × 5</div>
+                                <div class="text-emerald-400 text-xs mt-1">Faktor Perdana: 2, 3, 5</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kad 3: Faktor Sepunya & FSTB -->
+                <div class="manga-panel rounded-2xl p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-rose-500/20 text-rose-300 border border-rose-400 text-xs font-bold px-2.5 py-0.5 rounded-full">2.1.3 & 2.1.4 FSTB</span>
+                            <span class="text-xl">🔥</span>
+                        </div>
+                        <h3 class="text-lg font-extrabold text-white mb-2">Faktor Sepunya Terbesar (FSTB)</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                            Faktor sepunya yang mempunyai nilai <span class="text-rose-400 font-bold">paling besar</span> bagi dua atau lebih nombor bulat.
+                        </p>
+                    </div>
+                    <div class="bg-slate-950/80 border border-slate-700 rounded-xl p-3.5 text-sm space-y-2">
+                        <div class="font-bold text-rose-400">Contoh: FSTB bagi 18 dan 24</div>
+                        <div class="font-cyber text-xs bg-slate-900 p-2.5 rounded-lg space-y-1">
+                            <div><span class="text-amber-400 font-bold">2</span> | <u>18 , 24</u></div>
+                            <div><span class="text-amber-400 font-bold">3</span> | <u>&nbsp;9 , 12</u></div>
+                            <div class="pl-4 text-slate-400">3 , &nbsp;4 <span class="text-[10px] italic">(henti, tiada pembahagi sepunya)</span></div>
+                        </div>
+                        <div class="text-xs text-emerald-400 font-bold pt-1">
+                            FSTB = 2 × 3 = <span class="text-base text-white">6</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BAHAGIAN 2: 2.2 GANDAAN, GANDAAN SEPUNYA & GSTK -->
+        <section class="space-y-4">
+            <div class="flex items-center gap-3">
+                <div class="bg-sky-500 text-slate-950 font-anime-title text-2xl sm:text-3xl px-4 py-1 rounded-xl border-2 border-sky-200 shadow">
+                    TAHAP 2: STANDARD KANDUNGAN 2.2
+                </div>
+                <h2 class="font-cyber text-xl sm:text-2xl font-bold text-sky-400">
+                    GANDAAN, GANDAAN SEPUNYA & GSTK
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- Kad 4: Gandaan & Gandaan Sepunya -->
+                <div class="manga-panel-blue rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-sky-500/20 text-sky-300 border border-sky-400 text-xs font-bold px-3 py-0.5 rounded-full">2.2.1 GANDAAN & GANDAAN SEPUNYA</span>
+                            <span class="text-2xl">🌀</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-2">Gandaan & Gandaan Sepunya</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                            <span class="text-sky-400 font-bold">Gandaan</span> diperoleh apabila suatu nombor bulat didarabkan dengan nombor bulat bukan sifar (1, 2, 3, 4...). <span class="text-amber-300 font-bold">Gandaan Sepunya</span> ialah gandaan yang sama bagi dua atau lebih nombor.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-950/80 border border-sky-900 rounded-xl p-4 space-y-2 text-xs sm:text-sm font-cyber">
+                        <div>
+                            <span class="text-sky-400 font-bold">Gandaan 4:</span> 4, 8, <span class="bg-amber-400 text-slate-950 font-bold px-1.5 rounded">12</span>, 16, 20, <span class="bg-amber-400 text-slate-950 font-bold px-1.5 rounded">24</span>, 28...
+                        </div>
+                        <div>
+                            <span class="text-sky-400 font-bold">Gandaan 6:</span> 6, <span class="bg-amber-400 text-slate-950 font-bold px-1.5 rounded">12</span>, 18, <span class="bg-amber-400 text-slate-950 font-bold px-1.5 rounded">24</span>, 30, 36...
+                        </div>
+                        <div class="pt-2 border-t border-slate-800 text-amber-300 font-bold">
+                            Gandaan Sepunya bagi 4 & 6 = 12, 24, 36...
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kad 5: Gandaan Sepunya Terkecil (GSTK) -->
+                <div class="manga-panel-blue rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-cyan-500/20 text-cyan-300 border border-cyan-400 text-xs font-bold px-3 py-0.5 rounded-full">2.2.2 GSTK (KAMEHAMEHA KUASA PENUH!)</span>
+                            <span class="text-2xl">💥</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-2">Gandaan Sepunya Terkecil (GSTK)</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                            Gandaan sepunya yang mempunyai nilai <span class="text-cyan-300 font-bold">paling kecil</span>. Menggunakan kaedah pembahagian berulang sehingga semua baki menjadi <span class="text-amber-300 font-bold">1</span>.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-950/80 border border-sky-900 rounded-xl p-4 text-xs sm:text-sm font-cyber flex items-center justify-between gap-4">
+                        <div class="space-y-1">
+                            <div class="text-sky-400 font-bold mb-1">Cari GSTK bagi 6 dan 8:</div>
+                            <div><span class="text-amber-400 font-bold">2</span> | <u>6 , 8</u></div>
+                            <div><span class="text-amber-400 font-bold">2</span> | <u>3 , 4</u></div>
+                            <div><span class="text-amber-400 font-bold">2</span> | <u>3 , 2</u></div>
+                            <div><span class="text-amber-400 font-bold">3</span> | <u>3 , 1</u></div>
+                            <div class="pl-4 text-emerald-400 font-bold">1 , 1</div>
+                        </div>
+                        <div class="bg-sky-950/70 border border-sky-500/50 rounded-xl p-3 text-center">
+                            <div class="text-xs text-sky-300">Darab semua pembahagi:</div>
+                            <div class="font-bold text-white mt-1">2 × 2 × 2 × 3</div>
+                            <div class="text-xl font-extrabold text-amber-400 mt-1">GSTK = 24</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BAHAGIAN 3: APLIKASI PENYELESAIAN MASALAH (DSKP 2.1.5 & 2.2.3) -->
+        <section class="manga-panel-gold rounded-3xl p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6 border-b border-amber-500/30 pb-4">
+                <div>
+                    <span class="text-xs font-cyber font-bold tracking-widest uppercase text-amber-400">DSKP 2.1.5 & 2.2.3 • Aplikasi & Kata Kunci Peperiksaan</span>
+                    <h2 class="font-anime-title text-3xl sm:text-4xl text-white mt-1">
+                        TEKNIK MENGESAN FSTB vs GSTK DALAM SOALAN
+                    </h2>
+                </div>
+                <span class="bg-amber-400 text-slate-950 font-extrabold text-xs px-3 py-1.5 rounded-lg self-start sm:self-center">
+                    TIP SKOR A+
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- FSTB Clue Box -->
+                <div class="bg-slate-900/90 border-2 border-orange-500/70 rounded-2xl p-5 space-y-3">
+                    <div class="flex items-center gap-2">
+                        <span class="bg-orange-500 text-slate-950 font-extrabold px-2.5 py-0.5 rounded text-sm">GUNA FSTB</span>
+                        <span class="text-sm font-bold text-orange-300">Apabila membahagi / memotong sama rata</span>
+                    </div>
+                    <div class="text-xs text-slate-300 space-y-1">
+                        <p>🔑 <span class="text-amber-300 font-bold">Kata Kunci:</span> <em>bilangan paling banyak, saiz paling besar, panjang maksimum, bahagi sama rata tanpa baki.</em></p>
+                    </div>
+                    <div class="bg-slate-950 p-3.5 rounded-xl border border-slate-800 text-xs space-y-1.5">
+                        <div class="font-bold text-white">Contoh Situasi Goku:</div>
+                        <p class="text-slate-300">Goku ada <span class="text-orange-400 font-bold">24 biji Senzu Bean</span> dan <span class="text-orange-400 font-bold">36 botol air</span>. Dia mahu membungkus ke dalam beg hadiah secara sama banyak. Berapa bilangan beg maksimum?</p>
+                        <p class="text-emerald-400 font-bold pt-1">Penyelesaian: FSTB(24, 36) = 12 beg.</p>
+                    </div>
+                </div>
+
+                <!-- GSTK Clue Box -->
+                <div class="bg-slate-900/90 border-2 border-sky-500/70 rounded-2xl p-5 space-y-3">
+                    <div class="flex items-center gap-2">
+                        <span class="bg-sky-400 text-slate-950 font-extrabold px-2.5 py-0.5 rounded text-sm">GUNA GSTK</span>
+                        <span class="text-sm font-bold text-sky-300">Apabila berlaku serentak / berulang kali</span>
+                    </div>
+                    <div class="text-xs text-slate-300 space-y-1">
+                        <p>🔑 <span class="text-sky-300 font-bold">Kata Kunci:</span> <em>bertemu semula, berkelip serentak, masa terawal bersama, pusingan serentak.</em></p>
+                    </div>
+                    <div class="bg-slate-950 p-3.5 rounded-xl border border-slate-800 text-xs space-y-1.5">
+                        <div class="font-bold text-white">Contoh Situasi Latihan:</div>
+                        <p class="text-slate-300">Goku tamat satu pusingan larian dalam <span class="text-sky-400 font-bold">6 minit</span>, manakala Vegeta mengambil masa <span class="text-sky-400 font-bold">8 minit</span>. Selepas berapa minit mereka bertemu semula di garisan mula?</p>
+                        <p class="text-emerald-400 font-bold pt-1">Penyelesaian: GSTK(6, 8) = 24 minit.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAHAGIAN 4: SCOUTER INTERAKTIF (SEMAK FAKTOR, FSTB & GSTK) -->
+        <section class="rounded-3xl border-3 border-emerald-500 bg-slate-900/95 p-6 shadow-xl">
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 mb-4">
+                <div>
+                    <span class="text-xs font-cyber font-bold text-emerald-400 uppercase tracking-wider">Alat Pengimbas Kuasa Saiyan (Interaktif)</span>
+                    <h3 class="font-anime-title text-2xl sm:text-3xl text-white">SCOUTER PENGIRA FAKTOR, FSTB & GSTK</h3>
+                </div>
+                <span class="text-xs text-slate-400">Masukkan 2 nombor bulat (1 - 200) untuk uji jawapan anda!</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+                <div class="flex items-center gap-3">
+                    <div class="w-full">
+                        <label class="block text-xs font-bold text-emerald-300 mb-1">Nombor A</label>
+                        <input id="numA" type="number" min="1" max="500" value="18" class="w-full bg-slate-950 border-2 border-emerald-500/60 focus:border-emerald-400 rounded-xl px-3 py-2 font-cyber text-lg font-bold text-white outline-none">
+                    </div>
+                    <div class="w-full">
+                        <label class="block text-xs font-bold text-emerald-300 mb-1">Nombor B</label>
+                        <input id="numB" type="number" min="1" max="500" value="24" class="w-full bg-slate-950 border-2 border-emerald-500/60 focus:border-emerald-400 rounded-xl px-3 py-2 font-cyber text-lg font-bold text-white outline-none">
+                    </div>
+                </div>
+
+                <div>
+                    <button onclick="runScouter()" class="w-full bg-emerald-500 hover:bg-emerald-400 active:translate-y-0.5 text-slate-950 font-cyber font-extrabold py-3 px-5 rounded-xl border-2 border-emerald-200 shadow-lg transition cursor-pointer">
+                        IMBAS KUASA NOMBOR ⚡
+                    </button>
+                </div>
+
+                <div id="scouter-output" class="scouter-screen rounded-xl p-3.5 font-cyber text-xs sm:text-sm space-y-1 text-emerald-100">
+                    <div>Faktor A (18): <span class="text-amber-300 font-bold">1, 2, 3, 6, 9, 18</span></div>
+                    <div>Faktor B (24): <span class="text-amber-300 font-bold">1, 2, 3, 4, 6, 8, 12, 24</span></div>
+                    <div class="pt-1 border-t border-emerald-500/40 flex justify-between">
+                        <span>FSTB: <strong class="text-orange-400 text-base">6</strong></span>
+                        <span>GSTK: <strong class="text-sky-300 text-base">72</strong></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="text-center text-xs text-slate-400 pb-4">
+            Infografik Pendidikan Matematik Tingkatan 1 (KSSM / DSKP) • Tema Anime Dragon Ball
+        </footer>
+
+    </div>
+
+    <script>
+        function getFactors(n) {
+            const factors = [];
+            for (let i = 1; i <= n; i++) {
+                if (n % i === 0) factors.push(i);
+            }
+            return factors;
+        }
+
+        function gcd(a, b) {
+            return b === 0 ? a : gcd(b, a % b);
+        }
+
+        function lcm(a, b) {
+            return (a * b) / gcd(a, b);
+        }
+
+        function runScouter() {
+            const inputA = parseInt(document.getElementById('numA').value, 10);
+            const inputB = parseInt(document.getElementById('numB').value, 10);
+            const output = document.getElementById('scouter-output');
+
+            if (isNaN(inputA) || isNaN(inputB) || inputA < 1 || inputB < 1 || inputA > 500 || inputB > 500) {
+                output.innerHTML = `<div class="text-rose-400 font-bold">Sila masukkan nombor bulat antara 1 hingga 500!</div>`;
+                return;
+            }
+
+            const fA = getFactors(inputA);
+            const fB = getFactors(inputB);
+            const fstb = gcd(inputA, inputB);
+            const gstk = lcm(inputA, inputB);
+
+            output.innerHTML = `
+                <div>Faktor (${inputA}): <span class="text-amber-300 font-bold">${fA.join(', ')}</span></div>
+                <div>Faktor (${inputB}): <span class="text-amber-300 font-bold">${fB.join(', ')}</span></div>
+                <div class="pt-1 border-t border-emerald-500/40 flex justify-between">
+                    <span>FSTB: <strong class="text-orange-400 text-base">${fstb}</strong></span>
+                    <span>GSTK: <strong class="text-sky-300 text-base">${gstk}</strong></span>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>
